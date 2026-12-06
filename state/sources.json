@@ -1,10 +1,10 @@
 {
   "outputs": {
-    "direct.json": 1611,
+    "direct.json": 1578,
     "via-proxy.json": 82116
   },
   "sources": {
-    "amnezia-ip-lite": 1572,
+    "amnezia-ip-lite": 1539,
     "itdog-inside": 1183,
     "itdog-outside": 39,
     "refilter-domains": 81460
